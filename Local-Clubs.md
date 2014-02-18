@@ -1,12 +1,14 @@
 Intro
 
 ## Rugby
+* Barton 
 * Broughton
 * Broughton Celtic
 * Broughton Rangers
 * Cavendish FC -> Salford FC
 * Salford FC
 * Swinton
+* The Crescent -> Salford FC
 
 ## Association Football (Soccer)
 * Ardwick AFC -> Manchester City
