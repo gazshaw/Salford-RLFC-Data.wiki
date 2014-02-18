@@ -7,7 +7,7 @@ Intro
 * Broughton Rangers
 * Cavendish FC -> Salford FC
 * Manchester FC (also played soccer)
-* Salford FC
+* Salford FC (Salford RLFC)
 * Seedley
 * Swinton
 * The Crescent -> Salford FC
@@ -19,7 +19,7 @@ Intro
 * Newton Heath -> Manchester United
 * Pendleton Olympic (1880s)
 * Salford City AFC
-* Salford FC (1880s)
+* Salford AFC (1880s)
 * Salford United AFC (1900s)
 * St Mark’s (West Gorton) -> Ardwick AFC -> Manchester City
 * West Gorton (St Mark’s) -> Ardwick AFC -> Manchester City
