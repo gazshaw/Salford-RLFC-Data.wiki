@@ -7,7 +7,11 @@ A list of materials to work from in creating individual text files. Note: some d
 ### Salford
 * Higson, James, [A History of Salford Football Club](https://www.dropbox.com/s/bs8a94ma8cej3ts/A%20History%20of%20Salford%20Football%20Club%20%281892%29%2C%20James%20Higson.PDF), Salford: J. Roberts & Sons, 1892. (In the public domain. Document scanned by Andrew Walsh.)
 
-### Other Clubs
+### Other RL Clubs
+
+### Rugby League
+
+### Other Sports
 
 ### General
 
