@@ -1,6 +1,7 @@
 A list of materials to work from in creating individual text files. Note: downloads are hosted on a shared Dropbox folder. Contributors will be granted access.
 
 ## Books
+* Higson, J., [A History of Salford Football Club](https://www.dropbox.com/s/bs8a94ma8cej3ts/A%20History%20of%20Salford%20Football%20Club%20%281892%29%2C%20James%20Higson.PDF), Salford: J. Roberts & Sons, 1892. In the public domain and scanned by Andrew Walsh. 
 
 ## Maps
 * [Map](https://www.dropbox.com/s/bbv6wfc2g1eodln/SfdHeritageSites.jpg) of Salford ground sites with [accompanying document](https://www.dropbox.com/s/bdi2fy92pebgxhb/Salford%20Grounds.docx) by Michael Holdsworth.
