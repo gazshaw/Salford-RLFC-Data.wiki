@@ -20,7 +20,7 @@ Intro
 * Pendleton Olympic (1880s)
 * Salford City AFC
 * Salford AFC (1880s)
-* Salford United AFC (1900s)
+* Salford United AFC (1900s, possibly 1905–1912)
 * St Mark’s (West Gorton) -> Ardwick AFC -> Manchester City
 * West Gorton (St Mark’s) -> Ardwick AFC -> Manchester City
 * Willows FC (1970s/80s)
