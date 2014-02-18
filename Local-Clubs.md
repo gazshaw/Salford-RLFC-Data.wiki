@@ -18,8 +18,9 @@ Intro
 * Manchester United
 * Newton Heath -> Manchester United
 * Pendleton Olympic (1880s)
-* Salford City AFC
 * Salford AFC (1880s)
+* Salford Amateurs -> Salford City AFC [! check]
+* Salford City AFC
 * Salford United AFC (1900s, possibly 1905–1912)
 * St Mark’s (West Gorton) -> Ardwick AFC -> Manchester City
 * Weaste Amateurs -> Salford United AFC [! check]
