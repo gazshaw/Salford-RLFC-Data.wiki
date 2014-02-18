@@ -11,7 +11,11 @@ A list of materials to work from in creating individual text files. Note: some d
 
 ### Rugby League
 
+### Rugby Union
+* Marshall, Rev. Frank (ed.), [Football: The Rugby Union Game](https://archive.org/details/footballrugbyuni00marsrich), London: Cassell & Company Ltd, 1892. (In the public domain, download archived by Archive.org)
+
 ### Other Sports
+* Shearman, Montague, [Athletics and Football](https://archive.org/details/athleticsandfoo01sheagoog), London: Longmans, Green and Co, 1887. (In the public domain, download archived by Archive.org)
 
 ### General
 
