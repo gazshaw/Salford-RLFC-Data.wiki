@@ -1,13 +1,23 @@
 Intro
 
 ## Rugby
+* Broughton
+* Broughton Celtic
+* Broughton Rangers
+* Cavendish FC -> Salford FC
+* Salford FC
+* Swinton
 
 ## Association Football (Soccer)
-* Manchester City | St Mark’s/West Gorton | Ardwick AFC
-* Manchester United | Newton Heath
+* Ardwick AFC -> Manchester City
+* Manchester City
+* Manchester United
+* Newton Heath -> Manchester United
 * Pendleton Olympic (1880s)
 * Salford FC (1880s)
 * Salford United AFC (1900s)
+* St Mark’s (West Gorton) -> Ardwick AFC -> Manchester City
+* West Gorton (St Mark’s) -> Ardwick AFC -> Manchester City
 
 ## Cricket
 * Salford United (1870s?) [check]
