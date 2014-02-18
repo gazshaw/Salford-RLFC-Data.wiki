@@ -6,7 +6,9 @@ Intro
 * Broughton Celtic
 * Broughton Rangers
 * Cavendish FC -> Salford FC
+* Manchester FC (also played soccer)
 * Salford FC
+* Seedley
 * Swinton
 * The Crescent -> Salford FC
 
