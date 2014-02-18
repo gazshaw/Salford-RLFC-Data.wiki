@@ -32,5 +32,36 @@ A list of materials to work from in creating individual text files. Note: some d
 ### Other clubs
 
 ### General
+#### Genealogy (census data, births/deaths etc.)
+* [Ancestry](http://www.ancestry.co.uk)
+* [Genes Reunited](http://www.genesreunited.co.uk)
+* [World Names](http://worldnames.publicprofiler.org) — Find the geographical prevalence of family names
+
+#### Governmental
+* [Public Information Online](http://www.publicinformationonline.com)
+
 #### Libraries
-#### Newspaper Digital Archives
+
+#### Maps
+##### Historical
+* [Manchester Historical Maps](http://manchester.publicprofiler.org/beta/) — 1772–1960
+* [New Popular Editions Maps](http://www.npemap.org.uk/) — 1940s–50s
+* [Old Maps](http://www.old-maps.co.uk/)
+* [OS 7th Series Slippy Map](http://timsc.dev.openstreetmap.org/openlayers/os7/)
+* [Out of Copyright Ordinance Survey Maps](http://ooc.openstreetmap.org/) — 1945–60
+
+##### Current
+
+##### Utilities
+* [Find Latitude and Longitude](http://www.findlatitudeandlongitude.com/)
+
+#### Newspaper and Magazine Digital Archives
+* [Archive.org Magazine Rack](https://archive.org/details/magazine_rack)
+* [British Newspaper Archive](http://www.britishnewspaperarchive.co.uk) — British Library’s online repo (from about £7 for 100 page downloads)
+* [Newsbank](http://infoweb.newsbank.com/signin/ManchesterCityCouncilLibraries) — Access limited to certain library memberships (Manchester Libraries members allowed and is free to join for UK residents)
+* [The Guardian and Observer archive](http://search.proquest.com/barcode?accountid=37105&groupid=66228) – Access limited to certain library memberships (Manchester Libraries members allowed and is free to join for UK residents)
+* [The Times Digital Archive](http://infotrac.galegroup.com/itweb/mclib) – Access limited to certain library memberships (Manchester Libraries members allowed and is free to join for UK residents)
+* [UK Press Online](http://www.ukpressonline.co.uk/ukpressonline/open/index.jsp)
+
+#### Web Archives
+*
