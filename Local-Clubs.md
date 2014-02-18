@@ -3,8 +3,8 @@ Intro
 ## Rugby
 * Barton 
 * Broughton
-* Broughton Celtic
 * Broughton Rangers
+* Broughton Wasps
 * Cavendish FC -> Salford FC
 * Manchester FC (also played soccer)
 * Salford FC (Salford RLFC)
@@ -14,6 +14,7 @@ Intro
 
 ## Association Football (Soccer)
 * Ardwick AFC -> Manchester City
+* Broughton Celtic [! check]
 * Manchester City
 * Manchester United
 * Newton Heath -> Manchester United
