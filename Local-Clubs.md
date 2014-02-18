@@ -17,7 +17,7 @@ Intro
 * Manchester City
 * Manchester United
 * Newton Heath -> Manchester United
-* Pendleton Olympic (1880s)
+* Pendleton Olympic (1880s) [! Check. Is that Pendleton, Salford or different? Likely. Definitely local.]
 * Salford AFC (1880s)
 * Salford Amateurs -> Salford City AFC [! check]
 * Salford City AFC
