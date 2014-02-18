@@ -21,4 +21,6 @@ Intro
 
 ## Cricket
 * Salford United (1870s?) [check]
-* Weaste | Monton & Weaste
+* Monton -> Monton & Weaste
+* Monton & Weaste
+* Weaste -> Monton & Weaste
