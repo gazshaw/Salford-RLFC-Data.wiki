@@ -18,10 +18,12 @@ Intro
 * Manchester United
 * Newton Heath -> Manchester United
 * Pendleton Olympic (1880s)
+* Salford City AFC
 * Salford FC (1880s)
 * Salford United AFC (1900s)
 * St Mark’s (West Gorton) -> Ardwick AFC -> Manchester City
 * West Gorton (St Mark’s) -> Ardwick AFC -> Manchester City
+* Willows FC (1970s/80s)
 
 ## Cricket
 * Salford United (1870s?) [check]
