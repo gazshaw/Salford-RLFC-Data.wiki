@@ -11,6 +11,8 @@ A list of materials to work from in creating individual text files. Note: downlo
 
 ## Websites
 ### General
+#### Libraries
+#### Newspaper Digital Archives
 
 ### Salford centric
 * [Salford Reds Heritage](http://salfordredsheritage.tumblr.com) Tumblr — online but not updated since January 2012.
