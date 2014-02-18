@@ -1,4 +1,4 @@
-A list of materials to work from in creating individual text files.
+A list of materials to work from in creating individual text files. Note: downloads are hosted on a shared Dropbox folder. Contributors will be granted access.
 
 ## Books
 
