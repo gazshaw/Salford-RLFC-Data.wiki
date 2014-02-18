@@ -22,12 +22,12 @@ Intro
 * Salford AFC (1880s)
 * Salford United AFC (1900s, possibly 1905–1912)
 * St Mark’s (West Gorton) -> Ardwick AFC -> Manchester City
-* Weaste Amateurs -> Salford United AFC [!check]
+* Weaste Amateurs -> Salford United AFC [! check]
 * West Gorton (St Mark’s) -> Ardwick AFC -> Manchester City
 * Willows FC (1970s/80s)
 
 ## Cricket
-* Salford United (1870s?) [!check]
+* Salford United (1870s?) [! check]
 * Monton -> Monton & Weaste
 * Monton & Weaste
 * Weaste -> Monton & Weaste
