@@ -7,6 +7,6 @@ A list of materials to work from in creating individual text files.
 ### General
 
 ### Salford centric
-* http://salfordredsheritage.tumblr.com](Salford Reds Heritage) Tumblr — online but not updated since January 2012
+* [http://salfordredsheritage.tumblr.com](Salford Reds Heritage) Tumblr — online but not updated since January 2012
 
 ### Other club centric
