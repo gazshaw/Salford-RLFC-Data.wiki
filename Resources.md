@@ -22,8 +22,9 @@ A list of materials to work from in creating individual text files. Note: some d
 ## Maps
 * [Map](https://www.dropbox.com/s/bbv6wfc2g1eodln/SfdHeritageSites.jpg) of Salford ground sites with [accompanying document](https://www.dropbox.com/s/bdi2fy92pebgxhb/Salford%20Grounds.docx) by Michael Holdsworth.
 
-## Spreadsheets
+## Documents and Spreadsheets
 * [Salford Super League Results Excel Workbook](https://www.dropbox.com/s/vpwy1auu9budd1u/Salford%20SL.xlsx) by Chris Swindells.
+* [Salford results, teams and scorers from 1896–1994](https://www.dropbox.com/sh/wdb5eqveagljjmz/Pnn5_KsQW3) — Archived in individual documents per season. Compiled by Graham Morris and scanned by Andrew Walsh.
 
 ## Websites
 ### Salford
