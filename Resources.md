@@ -4,17 +4,25 @@ A list of materials to work from in creating individual text files. Note: some d
 * Blah
 
 ## Books
-### Salford
+### Autobiographies & Biographies
+
+### Clubs
+#### Salford
 * Higson, James, [A History of Salford Football Club](https://www.dropbox.com/s/bs8a94ma8cej3ts/A%20History%20of%20Salford%20Football%20Club%20%281892%29%2C%20James%20Higson.PDF), Salford: J. Roberts & Sons, 1892. (In the public domain. Document scanned by Andrew Walsh.)
 
-### Other RL Clubs
+#### Rugby League Clubs
 
-### Rugby League
+#### Rugby Union Clubs
 
-### Rugby Union
+### Sports
+#### Rugby (until 1895)
 * Marshall, Rev. Frank (ed.), [Football: The Rugby Union Game](https://archive.org/details/footballrugbyuni00marsrich), London: Cassell & Company Ltd, 1892. (In the public domain, download archived by Archive.org)
 
-### Other Sports
+#### Rugby League
+
+#### Rugby Union
+
+#### Other Sports
 * Shearman, Montague, [Athletics and Football](https://archive.org/details/athleticsandfoo01sheagoog), London: Longmans, Green and Co, 1887. (In the public domain, download archived by Archive.org)
 
 ### General
