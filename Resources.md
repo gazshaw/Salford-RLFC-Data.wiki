@@ -49,6 +49,7 @@ A list of materials to work from in creating individual text files. Note: some d
 * [New Popular Editions Maps](http://www.npemap.org.uk/) — 1940s–50s
 * [Old Maps](http://www.old-maps.co.uk/)
 * [OS 7th Series Slippy Map](http://timsc.dev.openstreetmap.org/openlayers/os7/)
+* [Ordnance Survey Maps: Six-inch England and Wales] (http://maps.nls.uk/os/6inch-england-and-wales/) — 1842-1952 (comprehensive)
 * [Out of Copyright Ordinance Survey Maps](http://ooc.openstreetmap.org/) — 1945–60
 
 ##### Current
