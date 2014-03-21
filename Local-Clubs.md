@@ -1,20 +1,32 @@
 Intro
 
 ## Rugby
+* Adelphi Lads
+* Eccles -> Eccles and Salford Roosters
 * Barton 
 * Broughton
 * Broughton Rangers
 * Broughton Wasps
+* Cadishead Rhinos
 * Cavendish FC -> Salford FC
+* Folly Lane
+* Irlam Hornets
+* Langworthy
+* Langworthy Reds
 * Manchester FC (also played soccer)
 * Salford FC (Salford RLFC)
+* Salford Central (Weaste-based, c.2010)
+* Salford Juniors -> Eccles and Salford Roosters
 * Seedley
+* Seedley Hornets
+* Seedley Rangers
 * Swinton
 * The Crescent -> Salford FC
 
 ## Association Football (Soccer)
 * Ardwick AFC -> Manchester City
 * Broughton Celtic [! check]
+* Hulme Athenaeum (d.1863)
 * Manchester City
 * Manchester United
 * Newton Heath -> Manchester United
