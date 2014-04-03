@@ -14,7 +14,7 @@ Intro
 * Irlam Hornets
 * Langworthy
 * Langworthy Reds
-* Manchester FC (also played soccer)
+* Manchester FC (d. 1860, also played soccer early doors)
 * Pendlebury Cromwell (c. 1990s)
 * Prestwich (c. 1990s)
 * Salford FC (Salford RLFC)
