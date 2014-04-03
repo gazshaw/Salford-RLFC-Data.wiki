@@ -79,11 +79,12 @@ Intro
 
 ## Cricket
 * Broughton
-* Salford United (1870s?) [! check]
+* Denton
 * Manchester -> Lancashire C.C.C
 * Lancashire C.C.C
 * Manchester Cavendish (Hulme and District League c.1892)
 * Monton -> Monton & Weaste
 * Monton & Weaste
+* Salford United (1870s?) [! check]
 * Weaste -> Monton & Weaste
 * Western (splinter from Manchester)
