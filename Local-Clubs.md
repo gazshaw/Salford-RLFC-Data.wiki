@@ -4,6 +4,7 @@ Intro
 * Adelphi Lads
 * Eccles -> Eccles and Salford Roosters
 * Barton 
+* Boothstown (c. 1880s) 
 * Broughton
 * Broughton Rangers
 * Broughton Wasps
@@ -14,12 +15,15 @@ Intro
 * Langworthy
 * Langworthy Reds
 * Manchester FC (also played soccer)
+* Pendlebury Cromwell (c. 1990s)
+* Prestwich (c. 1990s)
 * Salford FC (Salford RLFC)
 * Salford Central (Weaste-based, c.2010)
 * Salford Juniors -> Eccles and Salford Roosters
 * Seedley
 * Seedley Hornets
 * Seedley Rangers
+* Swinton Victoria (c. 1990s)
 * Swinton
 * The Crescent -> Salford FC
 
@@ -40,8 +44,15 @@ Intro
 * West Gorton (St Mark’s) -> Ardwick AFC -> Manchester City
 * Willows FC (1970s/80s)
 
+## Baseball
+* Salford Reds (1930s)
+
 ## Cricket
+* Broughton
 * Salford United (1870s?) [! check]
+* Manchester -> Lancashire C.C.C
+* Lancashire C.C.C
 * Monton -> Monton & Weaste
 * Monton & Weaste
 * Weaste -> Monton & Weaste
+* Western (splinter from Manchester)
