@@ -4,44 +4,74 @@ Intro
 * Adelphi Lads
 * Eccles -> Eccles and Salford Roosters
 * Barton 
-* Boothstown (c. 1880s) 
+* Boothstown (c.1890s) 
 * Broughton
 * Broughton Rangers
 * Broughton Wasps
 * Cadishead Rhinos
 * Cavendish FC -> Salford FC
+* Free Wanderers (c. 1890s)
 * Folly Lane
 * Irlam Hornets
 * Langworthy
 * Langworthy Reds
-* Manchester FC (d. 1860, also played soccer early doors)
-* Pendlebury Cromwell (c. 1990s)
-* Prestwich (c. 1990s)
+* Manchester FC (d.1860, also played soccer early doors)
+* Manchester Rangers (c.1890s)
+* Manchester Rovers (c.1890s)
+* Pendlebury Cromwell (c.1990s)
+* Prestwich (c.1990s)
 * Salford FC (Salford RLFC)
 * Salford Central (Weaste-based, c.2010)
 * Salford Juniors -> Eccles and Salford Roosters
 * Seedley
 * Seedley Hornets
 * Seedley Rangers
-* Swinton Victoria (c. 1990s)
+* Swinton Hornets (c.1890s)
+* Swinton Victoria (c.1990s)
 * Swinton
 * The Crescent -> Salford FC
+* Walkden (c.1890s)
 
 ## Association Football (Soccer)
+* Agecroft (1880s)
 * Ardwick AFC -> Manchester City
+* Barton (1880s) (same as Barton that played rugby?)
+* Birch Hornets (1880s) (same as Birch?)
 * Broughton Celtic [! check]
+* Broughton Rovers (1880s)
+* Cheetham (1880s)
+* Crescent (1880s) (same as Crescent that played rugby and merged with Salford?)
+* Crumpsall (1880s)
+* Eccles Wanderers (1880s)
+* Griffin Newton Heath (1880s)
+* Highfield Rangers (1880s)
+* Hulme (same as Hulme Athenaeum?)
 * Hulme Athenaeum (d.1863)
+* Manchester Athenaeum (same as Hulme Athenaeum?)
 * Manchester City
 * Manchester United
 * Newton Heath -> Manchester United
+* Newton Heath Rangers (1880s) (Same as Newton Heath?)
+* Oldham Volunteers (1880s)
+* Pendlebury Athletic (1880s)
+* Pendleton (1880s) (same as Pendleton Olympic?)
 * Pendleton Olympic (1880s) [! Check. Is that Pendleton, Salford or different? Likely. Definitely local.]
 * Salford AFC (1880s)
 * Salford Amateurs -> Salford City AFC [! check]
 * Salford City AFC
 * Salford United AFC (1900s, possibly 1905–1912)
+* St George’s (Pendleton) (1880s)
+* St George’s Guild (1880s)
 * St Mark’s (West Gorton) -> Ardwick AFC -> Manchester City
+* St Phillips (1880s)
+* Swinton Athletic (1880s)
+* Swinton Lancers (1880s)
+* Trafford Rangers (1880s)
+* Walkden Rangers (1880s)
+* Weaste (1880s) (Same as Weaste Amateurs?)
 * Weaste Amateurs -> Salford United AFC [! check]
 * West Gorton (St Mark’s) -> Ardwick AFC -> Manchester City
+* Whit Lane Rangers (1880s)
 * Willows FC (1970s/80s)
 
 ## Baseball
@@ -52,6 +82,7 @@ Intro
 * Salford United (1870s?) [! check]
 * Manchester -> Lancashire C.C.C
 * Lancashire C.C.C
+* Manchester Cavendish (Hulme and District League c.1892)
 * Monton -> Monton & Weaste
 * Monton & Weaste
 * Weaste -> Monton & Weaste
