@@ -4,6 +4,7 @@ Intro
 * Adelphi Lads
 * Eccles -> Eccles and Salford Roosters
 * Barton 
+* Birch
 * Boothstown (c.1890s) 
 * Broughton
 * Broughton Rangers
@@ -38,6 +39,7 @@ Intro
 * Agecroft (1880s)
 * Ardwick AFC -> Manchester City
 * Barton (1880s) (same as Barton that played rugby?)
+* Birch -> Manchester Wanderers -> Manchester AFC (renamed)
 * Birch Hornets (1880s) (same as Birch?)
 * Broughton Celtic [! check]
 * Broughton Rovers (1880s)
@@ -50,13 +52,15 @@ Intro
 * Griffin Newton Heath (1880s)
 * Highfield Rangers (1880s)
 * Hulme (same as Hulme Athenaeum?)
-* Hulme Athenaeum (d.1863)
+* Hulme Athenaeum (d.1863) -> Manchester AFC -> Manchester Wanderers (merger)
 * Old Hulmeians (Lancashire Amateur League c.1910s)
+* Manchester AFC -> Manchester Wanderers (merger) -> Manchester AFC (renamed)
 * Manchester Athenaeum (perhaps an erroneous monicker for Hulme Athenaeum)
 * Manchester City
 * Manchester Ship Canal (Manchester Federation c.1900s)
 * Manchester Talbot (Manchester League c.1900s)
 * Manchester United
+* Manchester Wanderers -> Manchester AFC (renamed)
 * Monton (Manchester Federation c.1990s)
 * Newton Heath -> Manchester United
 * Newton Heath Athletic (Manchester League c.1900s)
