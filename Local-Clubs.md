@@ -43,6 +43,7 @@ Intro
 * Birch Hornets (1880s) (same as Birch?)
 * Broughton Celtic [! check]
 * Broughton Rovers (1880s)
+* Broughton Wasps
 * Bury Athenaeum (Lancashire Amateur League c.1910s)
 * Cheetham (1880s)
 * Crescent (1880s) (same as Crescent that played rugby and merged with Salford?)
