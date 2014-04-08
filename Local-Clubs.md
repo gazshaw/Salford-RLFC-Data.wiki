@@ -52,7 +52,7 @@ Intro
 * Hulme (same as Hulme Athenaeum?)
 * Hulme Athenaeum (d.1863)
 * Old Hulmeians (Lancashire Amateur League c.1910s)
-* Manchester Athenaeum (same as Hulme Athenaeum?)
+* Manchester Athenaeum (perhaps an erroneous monicker for Hulme Athenaeum)
 * Manchester City
 * Manchester Ship Canal (Manchester Federation c.1900s)
 * Manchester Talbot (Manchester League c.1900s)
