@@ -53,7 +53,7 @@ Intro
 * Highfield Rangers (1880s)
 * Hulme (same as Hulme Athenaeum?)
 * Hulme Athenaeum (d.1863) -> Manchester AFC -> Manchester Wanderers (merger)
-* Old Hulmeians (Lancashire Amateur League c.1910s) (could be alumni of Oldham Hulme Grammar)
+* Old Hulmeians (Lancashire Amateur League c.1910s) (could be alumni of Hulme/Oldham Hulme Grammar School)
 * Manchester AFC -> Manchester Wanderers (merger) -> Manchester AFC (renamed)
 * Manchester Athenaeum (perhaps an erroneous monicker for Hulme Athenaeum)
 * Manchester City
